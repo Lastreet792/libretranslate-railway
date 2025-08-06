@@ -1,0 +1,8 @@
+{
+  "build": {
+    "env": {
+      "LT_FRONTEND_LANGUAGE_SOURCE": "auto",
+      "LT_BACKEND": "argos"
+    }
+  }
+}
